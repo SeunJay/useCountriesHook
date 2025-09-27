@@ -1,4 +1,4 @@
-# countries-hook
+# seunjay-countries-hook
 
 A custom react hook to get the country information.
 
@@ -12,10 +12,10 @@ You can use the project in this way:
 
 ```bash
 # with npm
-npm install countries-hook
+npm install seunjay-countries-hook
 
 # with yarn
-yarn add countries-hook
+yarn add seunjay-countries-hook
 ```
 
 ### Usage
@@ -23,7 +23,7 @@ yarn add countries-hook
 - Import the package in your app:
 
 ```js
-import { useCountry } from "countries-hook";
+import { useCountry } from "seunjay-countries-hook";
 ```
 
 - Get the country information from the hook:
