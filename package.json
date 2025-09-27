@@ -1,5 +1,5 @@
 {
-  "name": "countries-hook",
+  "name": "seunjay-countries-hook",
   "version": "1.0.2",
   "description": "A custom react hook to fetch a list of countries with details",
   "main": "dist/index.js",
@@ -22,10 +22,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/SeunJay/useCountries"
+    "url": "https://github.com/SeunJay/useCountriesHook"
   },
   "bugs": {
-    "url": "https://github.com/SeunJay/useCountries/issues"
+    "url": "https://github.com/SeunJay/useCountriesHook/issues"
   },
   "peerDependencies": {
     "react": "^19.1.1",
